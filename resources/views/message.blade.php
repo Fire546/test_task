@@ -25,6 +25,7 @@
             <th>Имя</th>
             <th>Email</th>
             <th>Сообщение</th>
+            <th>Дата создания</th>
         </tr>
     </thead>
     <tbody>
@@ -33,6 +34,7 @@
                 <td>{{ $message->name }}</td>
                 <td>{{ $message->email }}</td>
                 <td>{{ $message->message }}</td>
+                <td>{{ $message->created_at }}</td>
             </tr>
         @endforeach
 </body>
