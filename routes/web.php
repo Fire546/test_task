@@ -1,0 +1,11 @@
+<?php
+
+use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\MessageController;
+
+Route::get('/', function () {
+    return view('welcome');
+});
+
+Route::get('/message', [MessageController::class, 'index'])->name('index');
+Route::post('/message', [MessageController::class, 'store'])->name('store');
